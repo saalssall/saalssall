@@ -4,7 +4,7 @@
 
 🌱 Learning Operating Systems, Machine Learning, Data Science, Algorithms, AI, Networking, and Cyber Security
 
-💻 Working with Python, R, SQL, C#, C, Shell, and JavaScript/React
+💻 Working with Python, R, SQL, C#, C, Bash, and JavaScript/React
 
 ---
 
