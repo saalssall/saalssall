@@ -13,7 +13,7 @@
 - **Machine Learning projects** - supervised learning, unsupervised learning, tree-based learning, text mining, and web log mining
 
 ### 🛠️ Tech Stack
-- **Languages:** Python, R, C#, Shell, JavaScript, C
+- **Languages:** Python, R, C#, Bash, JavaScript, C
 - **Tools:** VS Code, Jupyter Notebook, RStudio, IntelliJ IDEA, JetBrains Rider
 - **Libraries:** scikit-learn, pandas, ggplot2, React, Tailwind CSS
 
